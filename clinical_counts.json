@@ -1,0 +1,23 @@
+{
+  "records": 1104,
+  "negative": 1030,
+  "positive": 74,
+  "flagged": {
+    "platelets": 225,
+    "hemoglobin": 220,
+    "white_blood_cells": 277,
+    "neutrophils": 370
+  },
+  "cleaned_rates": {
+    "platelets": 0.203804,
+    "hemoglobin": 0.199275,
+    "white_blood_cells": 0.250906,
+    "neutrophils": 0.335145
+  },
+  "linked": {
+    "records": 1103,
+    "positive": 74,
+    "negative": 1029
+  },
+  "unlinked": 1
+}

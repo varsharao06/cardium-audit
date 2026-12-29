@@ -6,3 +6,7 @@
 !/recorded.json
 !/README.md
 !/requirements.txt
+!/CLINICAL.md
+!/clinical.py
+!/test_clinical.py
+!/clinical_counts.json
