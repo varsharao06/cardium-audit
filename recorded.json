@@ -1,0 +1,67 @@
+{
+  "images": 6558,
+  "patients": 1103,
+  "chd": 74,
+  "non_chd": 1029,
+  "fold_errors": 0,
+  "median_images_chd_non_chd": [
+    11,
+    4
+  ],
+  "exact_groups": {
+    "total": 269,
+    "within": 38,
+    "across": 231
+  },
+  "similar_pairs": {
+    "total": 425,
+    "within": 183,
+    "across": 242,
+    "cross_fold": 192,
+    "cross_label": 59
+  },
+  "flags_non_chd_then_chd": {
+    "has_caliper": [
+      0.156,
+      0.283
+    ],
+    "is_doppler": [
+      0.182,
+      0.129
+    ],
+    "any_caliper": [
+      0.399,
+      0.797
+    ],
+    "any_doppler": [
+      0.238,
+      0.203
+    ]
+  },
+  "experiments": {
+    "visit_counts": {
+      "auroc": 0.815,
+      "low": 0.767,
+      "high": 0.861,
+      "auprc": 0.276
+    },
+    "train_only": {
+      "auroc": 0.584,
+      "low": 0.514,
+      "high": 0.652,
+      "auprc": 0.089
+    },
+    "all_rows_invalid": {
+      "auroc": 0.65,
+      "low": 0.58,
+      "high": 0.718,
+      "auprc": 0.138
+    },
+    "suspect_features": {
+      "auroc": 0.624,
+      "low": 0.551,
+      "high": 0.697,
+      "auprc": 0.124
+    }
+  }
+}
