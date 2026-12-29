@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/audit.py
+!/extract.py
+!/test_audit.py
+!/recorded.json
+!/README.md
+!/requirements.txt
