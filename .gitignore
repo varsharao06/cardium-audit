@@ -14,3 +14,7 @@
 !/test_feature_audit.py
 !/feature_review.json
 !/FEATURES.md
+!/MARKERS.md
+!/marker_audit.py
+!/test_marker_audit.py
+!/marker_rates.csv

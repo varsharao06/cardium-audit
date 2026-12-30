@@ -1,0 +1,7 @@
+group,non_chd_n,non_chd_rate,chd_n,chd_rate,odds_ratio
+images,5468,0.1562,1051,0.2826,2.1282
+doppler,5468,0.1822,1051,0.1294,0.6674
+without_doppler,4472,0.1165,915,0.2634,2.7116
+with_doppler,996,0.3343,136,0.4118,1.3937
+patients,1029,0.3994,74,0.7973,5.9144
+patients_doppler,1029,0.2381,74,0.2027,0.8136
