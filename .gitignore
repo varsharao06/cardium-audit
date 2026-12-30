@@ -10,3 +10,7 @@
 !/clinical.py
 !/test_clinical.py
 !/clinical_counts.json
+!/feature_audit.py
+!/test_feature_audit.py
+!/feature_review.json
+!/FEATURES.md
