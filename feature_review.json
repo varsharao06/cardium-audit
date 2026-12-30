@@ -1,0 +1,24 @@
+{
+  "cleaning_records": 1104,
+  "image_linked_records": 1103,
+  "displayed_flag_rates": {
+    "physical_activity_missing": 0.458333,
+    "depression_screening_missing": 0.441123,
+    "neutrophils_missing": 0.335145,
+    "psychosocial_risk_missing": 0.319746,
+    "gestational_week_of_imaging_first_missing": 0.289855,
+    "gestational_week_of_imaging_max_missing": 0.289855,
+    "gestational_week_of_imaging_min_missing": 0.289855,
+    "us_year_first_missing": 0.286232,
+    "hematocrit_missing": 0.252717,
+    "white_blood_cells_missing": 0.250906,
+    "thromboembolic_risk_missing": 0.242754,
+    "platelets_missing": 0.203804,
+    "hemoglobin_missing": 0.199275,
+    "nutritional_deficiencies_missing": 0.047101,
+    "tobacco_use_missing": 0.042572
+  },
+  "year_missing_inferred": 316,
+  "original_rule_eligible": 15,
+  "original_rule_retained_proxy_flags": 1
+}
