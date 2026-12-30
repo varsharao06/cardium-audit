@@ -18,3 +18,6 @@
 !/marker_audit.py
 !/test_marker_audit.py
 !/marker_rates.csv
+!/PAIR_OVERLAP.md
+!/pair_overlap.py
+!/test_pair_overlap.py

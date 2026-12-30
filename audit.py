@@ -16,6 +16,8 @@ import cv2
 import numpy as np
 import pandas as pd
 
+from pair_overlap import observed_counts
+
 LABELS = {"CHD": 1, "Non_CHD": 0}
 
 
@@ -249,6 +251,18 @@ def audit(flat, fold_root):
         v = df[col].to_numpy()
         return int((v[cross.i] != v[cross.j]).sum())
 
+    test_folds = df.test_fold.to_numpy()
+    classes = df.label.to_numpy()
+    digests = df.digest.to_numpy()
+    overlap = observed_counts(
+        (
+            bool(test_folds[i] != test_folds[j]),
+            bool(classes[i] != classes[j]),
+            bool(digests[i] == digests[j]),
+        )
+        for i, j in zip(cross.i, cross.j, strict=True)
+    )
+
     kept = df.drop_duplicates(["pid", "digest"])
     patient = kept.groupby("pid").agg(
         label=("label", "first"), caliper=("caliper", "max"), doppler=("doppler", "max")
@@ -272,6 +286,7 @@ def audit(flat, fold_root):
         "cross_patient_pairs": len(cross),
         "cross_patient_different_fold": differences("test_fold"),
         "cross_patient_different_label": differences("label"),
+        "cross_patient_overlap": overlap,
         "image_flags": rates(kept),
         "patient_flags": rates(patient),
     }
